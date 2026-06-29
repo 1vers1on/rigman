@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rigman"
+version = "0.1.0"
+description = "Supervisor daemon and CLI for Hamlib rigctld"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Ellie"}]
+dependencies = []
+
+[project.optional-dependencies]
+serial = ["pyserial"]
+
+[project.scripts]
+rigman = "rigman:main"
+
+[tool.setuptools]
+py-modules = ["rigman"]

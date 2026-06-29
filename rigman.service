@@ -1,0 +1,14 @@
+[Unit]
+Description=rigman - Hamlib rigctld supervisor
+After=network.target
+
+[Service]
+Type=simple
+# Adjust the path if you put rigman somewhere other than /usr/local/bin
+ExecStart=/usr/local/bin/rigman run
+ExecReload=/usr/local/bin/rigman reload
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target
